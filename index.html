@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Theme Toggle -->
+        <header class="header">
+            <h1><i class="fas fa-chart-line"></i> Productivity Dashboard</h1>
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <!-- Time and Date Section -->
+        <section class="time-section">
+            <div class="time-display">
+                <div id="current-time" class="current-time">--:--:--</div>
+                <div id="current-date" class="current-date">-- --, ----</div>
+            </div>
+        </section>
+
+        <!-- Quote of the Day Section -->
+        <section class="quote-section">
+            <div class="quote-container">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p id="quote-text" class="quote-text">Loading inspirational quote...</p>
+                <p id="quote-author" class="quote-author">- Unknown</p>
+            </div>
+        </section>
+
+        <!-- Task Management Section -->
+        <section class="tasks-section">
+            <div class="tasks-header">
+                <h2><i class="fas fa-tasks"></i> Daily Tasks</h2>
+                <div class="task-stats">
+                    <span id="completed-count">0</span> completed / <span id="total-count">0</span> total
+                </div>
+            </div>
+            
+            <div class="add-task-container">
+                <input type="text" id="task-input" placeholder="Add a new task..." maxlength="100">
+                <button id="add-task-btn" class="add-task-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+
+            <div class="tasks-list" id="tasks-list">
+                <!-- Tasks will be dynamically added here -->
+            </div>
+
+            <div class="tasks-actions">
+                <button id="clear-completed-btn" class="clear-btn">Clear Completed</button>
+                <button id="clear-all-btn" class="clear-btn">Clear All</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
